@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Changa+One:ital@0;1&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="app.css">
+    <link rel="stylesheet" href="Queries.css">
+    <title>BC</title>
+</head>
+<body>
+
+        <!-- NAV SECTION -->
+
+     <div class="con">
+        <header>
+            <div class="nav-cta">
+                <div  class="nav-text">
+                    <p>Choose another country or location to see content specific to your location.</p>
+                </div>
+
+                <form class="nav-form" action="/api/v1/BC">
+                    <div>
+                        <select name="country" id="country">
+                            <option value="Naija">✓ Nigeria</option>
+                            <option value="Others">Other country or region</option>
+                        </select>
+                    </div>
+                    <div>
+                        <a class="nav-text-btn" href="/">Continue</a>
+                    </div>
+                </form>
+            </div>
+
+            <br><br>
+
+            <div class="nav-con">
+                <div class="menu-links-con">
+                    <div class="logo">
+                        <span>BC</span>
+                    </div>
+
+                    <div class="menu-links-con">
+                        <a class=" btn-outline hero-btn-1" href="/">Shop</a>
+                        <a class="btn-outline hero-btn-1" href="/">Mobile</a>
+                        <a class="btn-outline hero-btn-1" href="/">TV & AV</a>
+                        <a class="btn-outline hero-btn-1" href="/">Appliances</a>
+                        <a class="btn-outline hero-btn-1" href="/">Monitor</a>
+                        <a class="btn-outline hero-btn-1" href="/">Wearables</a>
+                    </div>
+                </div>
+                
+                <div class="cta-con">
+                    <div class="cta-text">
+                        <a class="btn-outline hero-btn-1btn-outline hero-btn-1"  href="/">Support</a>
+                        <a class="btn-outline hero-btn-1btn-outline hero-btn-1" href="/">For Business</a>
+                    </div>
+                    
+                    <div class="nav-icons">
+                        <img src="/BC/Photos/nav-search.svg" alt="search" width="20px">
+                        <img src="/BC/Photos/nav-person.svg" alt="search" width="20px">
+                    </div>
+                </div>
+            </div>
+        </header>
+    
+        <!-- HERO SECTION -->
+
+        <div class="hero-con">
+            <h1>Better Tech. <br> Better Prices.</h1>
+            <p>No gimmicks. Just Premium products at honest prices.</p>
+
+            <div class="hero-btn">
+                <a class="btn-outline hero-btn-1" href="/">Learn more</a>
+                <a class="btn hero-btn-2"  href="/">Order</a>
+            </div>
+
+            <img src="/BC/Photos/hero-img-removebg-preview.png" alt="Welcome" width="700px">
+        </div>
+    
+    <!-- FEATURES SECTION -->
+
+        <div class="features-card-1">
+            <div class="card-1-text">
+                <div>
+                    <img  src="/BC/Photos/circle-user-regular-full.svg" alt="user" width="30px">
+
+                    <p>Sign in for free shipping*, recommendations, easy order tracking and more.</p>
+                </div>
+
+                <div>
+                    <span>*Exclusions apply. <span>Learn more.</span></span>
+                </div>
+            </div>
+
+            <div class="card-1-cta">
+                <a class="btn card-1-btn1" href="/Kronix/login.html">Sign in</a>
+                <a class="btn card-1-btn2" href="/Kronix/signup.html">Create an account</a>
+            </div>
+        </div>
+
+        <br><br>
+
+        <div class="features-card-2">
+            <div class="cards">
+                <h3>Home  Pod </h3>
+
+                <img class="cards-img" src="/BC/Photos/card1-item-1.png" alt="HomePod" width="100px">
+
+                <a class="btn card2-btn" href="/">Shop now</a>
+            </div>
+            <div class="cards">
+                <h3>Apple TV 4K</h3>
+
+                <img class="cards-img" src="/BC/Photos/card1-item-2.png" alt="Apple TV 4k" width="100px">
+
+
+                <a class="btn card2-btn" href="/">Shop now</a>
+            </div>
+            <div class="cards">
+                <h3>Apple Watch</h3>
+
+                <img class="cards-img" src="/BC/Photos/card1-item-3.png" alt="Apple-watch" width="100px">
+
+                <a class="btn card2-btn" href="/">Shop now</a>
+            </div>
+            <div class="cards">
+                <h3>Vision Pro</h3>
+
+                <img class="cards-img" src="/BC/Photos/card1-item-4.png" alt="Homeview" width="100px">
+
+                <a class="btn card2-btn" href="/">Shop now</a>
+            </div>
+        </div>
+
+
+        <div class="features-card-3">
+            <div class="features3-card-1">
+                <img class="cards-img" src="/BC/Photos/card2-item-1.png" alt="Samsung" width="900px">
+
+                <h2>Activation mode</h2>
+
+                <p>We are bringing all you need stay tunned.</p>
+
+                <span>Terms and condition apply.</span>
+
+                <br><br>
+
+                <a  class="btn card3-btn-1" href="/">Learn more</a>
+            </div>
+
+            <div class="features3-card-2">
+                <h2>Save up to $1200</h2>
+
+                <p>On iphone 17pro with qualifying activation.</p>
+
+                <span>Exclusions, terms and condition apply.</span>
+
+                <br>
+
+                <a class=" card3-btn-2" href="/">Shop now</a>
+
+                <br>
+
+                <img class="cards-img" src="/BC/Photos/card2-item-2 .png" alt="Iphone 17pro" width="300px">
+            </div>
+        </div>
+
+        <br><br>
+
+        <div class="features-card-4">
+            <div class="card-4-item-1">
+                <h3>Gift for everyone on your list</h3>
+
+                 <a class="card3-btn-2" href="/">Shop all Gift ideas</a>
+            </div>
+
+            <div class="card-4-item-2">
+                <div>
+                    <img class="card4-img" src="/BC/Photos/card3.jpg" alt="Gift" width="300px"> 
+                </div>
+
+                <div class="circles-con">
+                    <div class="circles-alignment">
+                        <div>
+                        <a class="circles" href="/">Him</a>
+                        </div>
+
+                        <div>
+                            <a class="circles-text card3-btn-2" href="/">Him</a>
+                        </div>
+                    </div>
+                    
+                    <div class="circles-alignment">
+                        <div>
+                            <a class="circles" href="/">Her</a>
+                        </div>
+                        <div>
+                            <a class="circles-text card3-btn-2" href="/">Her</a>
+                        </div>
+                    </div>
+                    
+                    <div class="circles-alignment">
+                        <div>
+                            <a class="circles" href="/">Kids</a>
+                        </div>
+                        <div>
+                            <a class="circles-text card3-btn-2" href="/">Kids</a>
+                        </div>
+                    </div>
+                    
+                    <div class="circles-alignment">
+                        <div>
+                            <a class="circles" href="">Teens</a>
+                        </div>
+                        <div>
+                            <a class="circles-text card3-btn-2"  href="">Teens</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <br><br>
+
+        <div class="features-card-5">
+            <div class="card-5-item-1">
+                <h3>The latest in legendery sound</h3>
+
+                <p>Shop Bose's latest headphones and speakers.</p>
+
+                <br>
+
+                <a href="/">Shop all</a>
+            </div>
+
+            <div class="card-5-item-2">
+                <div class="card5-item2-cards">
+                    <img class="card5-img" src="/BC/Photos/card4-item1.png" alt="Bose" width="300px">
+
+                    <p>Sony - Wireless Bluetooth...</p>
+
+                    <br><br><br>    
+
+                    <span class="Card5-item2-price">$199</span>             
+                </div>
+
+                <div class="card5-item2-cards">
+                    <img class="card5-img" src="/BC/Photos/card4-item2.png" alt="Sony" width="300px">
+                
+                    <p>Sony - Comfort Headsets...</p>
+
+                    <br><br><br>
+
+                    <span class="Card5-item2-price">$359</span>
+                </div>
+
+                <div class="card5-item2-cards">
+                    <img class="card5-img" src="/BC/Photos/card4-item3.png" alt="Sony" >
+
+                    <p>Sony -BoomBox speaker...</p>
+
+                    <br><br><br>
+
+                    <span class="Card5-item2-price">$269</span>
+                </div>
+                <div class="card5-item2-cards">
+                    <img class="card5-img" src="/BC/Photos/card4-item4.png" alt="Sony" >
+
+                    <p>Sony - Ultra Speaker...</p>
+
+                    <br><br><br>
+
+                    <span class="Card5-item2-price">$499</span>
+                </div>
+            </div>
+        </div>
+
+        <br><br>
+
+        <div class="features-card-6">
+            <div class="card6-item-1">
+                <div class="item1-boder">
+                    <h2>DEAL <br> OF THE <br> DAY</h2>
+                </div>
+                
+                <div class="item1-cta">
+                    <a href="/">See all Deal of the Day</a>
+                </div>
+            </div>
+
+            <div class="card6-item-2">
+                <div class="card6-cards">
+                    <span class="card6-discount">Save $200</span>
+
+                    <img class="card6-img" src="/BC/Photos/card6-item1.png" alt="Macbook">
+
+                    <p>MacBook Pro</p>
+
+                    <span>Top Deal</span>
+
+                    <span class="card6-price">$800</span>
+                </div>
+                <div class="card6-cards">
+                    <span class="card6-discount">Save $150</span>
+
+                    <img class="card6-img" src="/BC/Photos/card6-item2.png" alt="Canon camera">
+
+                    <p>Canon Camera</p>
+
+                    <span>Top Deal</span>
+
+                    <span class="card6-price">$1500</span>
+                </div>
+                <div class="card6-cards">
+                    <span class="card6-discount">Save $200</span>
+
+                    <img class="card6-img" src="/BC/Photos/card6-item3.png" alt="Macbook">
+
+                    <p>MX mouse</p>
+
+                    <span>Top Deal</span>
+
+                    <span class="card6-price">$1000</span>
+                </div>
+                <div class="card6-cards">
+                    <span class="card6-discount">Save $300</span>
+
+                    <img class="card6-img" src="/BC/Photos/card6-item4.png" alt="Arik Tv">
+
+                    <p>Arik Tv</p>
+
+                    <span>Top Deal</span>
+
+                    <span class="card6-price">$2100</span>
+                </div>
+            </div>
+        </div>
+
+            <br><br>
+
+        <div class="features-card-7">
+            <div class="card7-text">
+                <h2>DROPS</h2>
+                <p>Snag limited product releases and additional saving - only in the app.</p>
+            </div>
+
+            <div class="card7-cards">
+                <div class="text-items-con">
+                    <div class="text-con">
+                        <div class="text">
+                            <img src="/BC/Photos/card7-icon.svg" alt="arrow" width="25px">
+                            <h3 class="text-heading">NEXT DROP</h3>
+                        </div>
+
+                        <div class="text-time">
+                            <div>
+                                <h3 class="time-text-base">00</h3>
+                                <span class="time-text-sm">Days</span>
+                            </div>
+                            <div>
+                                <h3 class="time-text-base">04</h3>
+                                <span class="time-text-sm">Hours</span>
+                            </div>
+                            <div>
+                                <h3 class="time-text-base">06</h3>
+                                <span class="-basetime-sm">Mins</span>
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <div class="text-cta">
+                                <a  href="/">Get the app</a>
+                            </div> 
+                        </div>
+                    </div>
+                </div>
+
+                <br>
+
+                <div class="product-con">
+                    <div class="product-items"> 
+                        <span class="product-text-sm">Drops today</span>
+
+                        <br>
+
+                        <img class="card7-img" src="/BC/Photos/card7-item-1.png" alt="toy car" width="300px">
+
+                        <p class="product-text-base">LEGO - Technic Ferrari Car</p>
+                    </div>
+                    <div class="product-items">
+                        <span class="product-text-sm">Drops tomorrow</span>
+
+                        <br>
+
+                        <img class="card7-img" src="/BC/Photos/card7-item-2.png" alt="toothbrush" width="300px">
+
+                        <p class="product-text-base">AquaSonic - Rechargeable</p>
+                    </div>
+                    <div class="product-items">
+                        <span class="product-text-sm">Drops today</span>
+
+                        <br>
+
+                        <img class="card7-img" src="/BC/Photos/card7-item-3.png" alt="juicer" width="300px">
+
+                        <p class="product-text-base">DREO - All-in-1 Electric Juicer...</p>
+                    </div>
+                    <div class="product-items">
+                        <span class="product-text-sm">Drops today</span>
+
+                        <br>
+
+                        <img class="card7-img" src="/BC/Photos/card7-item-4.png" alt="Iron" width="300px">
+
+                        <p class="product-text-base">KENWOOD - Pressing Iron</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <br><br>
+
+        <div class="features-card-8">
+            <div>
+                <img src="/BC/Photos/Card8.png" alt="atm card" width="200px">
+            </div>
+            
+            <div class="card-8-text">
+                <h2>12 month financing</h2>
+
+                <p>On storewide purchases totalling $299 and up. </p>
+            </div>
+           
+            <div class="card-8-cta">
+                <a href="/">Learn more</a>
+            </div>
+            
+        </div>
+
+        <br><br>
+
+        <div class="features-card-9">
+            <div class="card9-item-1">
+                <img src="/BC/Photos/card9.svg" alt="" width="100px">
+                <h3 class="card-9-text-base">Compromise  nothing</h3>
+            </div>
+
+            <div>
+                <a href="/" class="card-9-text-base btn-outline hero-btn-1btn-outline hero-btn-1">More for your money</a>
+                <p class="card9-text-sm">Enjoy everything from financing to price match.</p>
+            </div>
+
+            <div>
+                <a href="/" class="card-9-text-base btn-outline hero-btn-1btn-outline hero-btn-1">Support and services</a>
+                <p class="card9-text-sm">Including setup, installation,and repair.</p>
+            </div>
+
+            <div>
+                <a href="/" class="card-9-text-base btn-outline hero-btn-1btn-outline hero-btn-1">Same-day pickup</a>
+                <p class="card9-text-sm">Get your tech on your terms, from your comfort</p>
+            </div>
+            <div>
+                <a href="/" class="card-9-text-base btn-outline hero-btn-1btn-outline hero-btn-1">Endless  selection</a>
+                <p class="card9-text-sm">From the basic essentials to  premium Tech, all in one Go! </p>
+            </div>     
+        </div>
+
+        <br><br>
+
+        <div class="features-card-10">
+            <div>
+                <img class="card10-icon" src="/BC/Photos/card10-item-1.svg" alt="support">
+
+                <a href="/">Visit our support <br> center</a>
+            </div>
+            <div>
+                <img class="card10-icon" src="/BC/Photos/card10-item-2.svg" alt="StatuCheck our order status">
+
+                <a href="/">Check our order <br> status</a>
+            </div>
+            <div>
+                <img class="card10-icon" src="/BC/Photos/card10-item-3.svg" alt="Truck">
+
+                <a href="/">Shipping, Delivery,& Store Pickup</a>
+            </div>
+            <div>
+                <img class="card10-icon" src="/BC/Photos/card10-item-4.svg" alt="exchange">
+
+                <a href="/">Returns & Exchanges</a>
+            </div>
+        </div>
+
+        <br><br>
+
+        <hr>
+
+        <br><br>
+
+        <div class="features-cta">
+            <h2>Join the Community</h2>
+
+            <p>Get updates about products, events, and offer</p>
+           
+            <br>
+
+            <form action="/api/v1/BC">
+                <input class="email" id="name" type="email" placeholder="EMAIL ADDRESS">
+
+                <div class="terms-cta">
+                    <input class="checkbox" id="checkbox" type="checkbox">
+                    <label for="checkbox">YOU AGREE TO OUR <a href="/">PRIVACY</a> AND <a href="/">TERMS</a></label>
+                </div>
+
+                <button type="submit">SIGN UP  ></button>
+            </form>
+        </div>
+
+        <br><br>
+
+        <!-- FOOTER SECTION -->
+
+        <footer>
+                <div class="footer-cta">
+                    <div class="cta-item-1">
+                        <h2>ABOUT</h2>
+                        <h2>BC (R)</h2>
+                        <h2>COMMUNITY</h2>
+                        <h2>OFFERS</h2>
+                    </div>
+
+                 <br><br>
+
+                    <div class="cta-item-2">
+                        <div class="cta-2-text">
+                            <span>NEWSLETTER</span>     
+                        </div>
+                        
+                        
+                        <img src="/BC/Photos/footer1.svg" alt="news"width="20px">
+                        <div class="cta-2-text">
+                            <span>BUSINESS SALES ENQUIERES</span>
+                        </div>
+                        <img src="/BC/Photos/footer2.svg" alt="enquires" width="20px">
+                        <div class="cta-2-text">
+                            <span>STORE: UNITED KINGDOM</span>
+                        </div>
+                        <img src="/BC/Photos/footer3.svg" alt="location" width="20px">
+                        <div class="cta-2-text">
+                            <span>LANGUAGE: EN</span>
+                        </div>
+                        <img class="cta-2-icon" src="/BC/Photos/footer4.svg" alt="language" width="20px">
+                        <div class="cta-2-text">
+                            <span>CONSENT PREFERENCE</span>
+                        </div>
+                        <img src="/BC/Photos/footer 5.svg" alt="check" width="20px">
+                    </div>
+                </div>
+                    
+                <br><br>
+
+                <div class="social-links-con">
+                    <div class="details">
+                        <a class="details-text" href="/">ACCOUNT</a>
+                        <a class="details-text" href="/">CONTACT</a>
+                        <a class="details-text" href="/">LEGAL</a>
+                    </div>
+
+                    <div class="social-links-icon">
+                        <a class="details-text" href="/">INSTAGRAM</a>
+                        <a class="details-text" href="/">YOUTUBE</a>
+                        <a class="details-text" href="/"><img src="/BC/Photos/footer6.svg" alt="twitter" width="20px"></a>
+                        <a href="/">TIKTOK</a>
+                    </div>
+                </div>
+        </footer>
+     </div>
+</body>
+</html>
