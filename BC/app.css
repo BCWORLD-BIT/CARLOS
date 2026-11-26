@@ -424,7 +424,7 @@ form select {
     grid-template-columns: 1fr 1fr;
     place-items: center;
     gap: 3rem;
-    background-image: url(/BC/Photos/card-4-background-img.jpg);
+    background-image: url(Photos/card-4-background-img.jpg);
     background-size: cover;
     background-position: center;
     padding: 1.5rem 3rem;
